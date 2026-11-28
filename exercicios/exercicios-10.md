@@ -86,3 +86,20 @@ Resultado:
 
 
 Percebeu? Como começamos em 20 e diminuímos de 2 em 2, todos os números exibidos são pares.
+
+Agora quero que você tente algo um pouquinho diferente:
+
+Crie um programa que:
+1. Comece com contador = 1.
+2. Repita enquanto contador <= 15.
+3. Mostre apenas os números ímpares.
+4. Aumente o contador de 1 em 1.
+Dica: lembra da nossa primeira aula sobre números pares? Vamos aproveitar aquele conhecimento!
+
+Pode tentar!
+
+contador=1
+while contador<=15:
+  if contador%2==1:
+   print(contador)
+  contador=contador+1
